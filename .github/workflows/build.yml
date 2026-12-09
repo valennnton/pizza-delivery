@@ -1,1 +1,30 @@
+name: Build PIZZA.ELF
 
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: ps2dev/ps2dev:latest   # toolchain PS2 ya instalado (PS2SDK + gsKit)
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compilar
+        run: |
+          apk add --no-cache make || true
+          export PS2DEV=${PS2DEV:-/usr/local/ps2dev}
+          export PS2SDK=${PS2SDK:-$PS2DEV/ps2sdk}
+          export GSKIT=${GSKIT:-$PS2DEV/gsKit}
+          cd ps2
+          make clean
+          make
+
+      - name: Guardar PIZZA.ELF
+        uses: actions/upload-artifact@v4
+        with:
+          name: PIZZA-ELF
+          path: ps2/build/PIZZA.ELF
+          if-no-files-found: error
