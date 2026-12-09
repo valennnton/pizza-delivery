@@ -1,0 +1,40 @@
+{
+ "terrain": {
+  "tiles": 300,
+  "tile_m": 10.0,
+  "flat": true,
+  "grass": [
+   72,
+   80,
+   28
+  ],
+  "cliff": [
+   85,
+   84,
+   63
+  ]
+ },
+ "level": "level1",
+ "textures": 34,
+ "batches": 727,
+ "verts": 324879,
+ "tris": 191842,
+ "bytes": 4843570,
+ "tex_bytes": 425984,
+ "bbox_min": [
+  -0.25,
+  -0.18,
+  -4.33
+ ],
+ "bbox_max": [
+  200.64,
+  16.11,
+  150.0
+ ],
+ "skipped": {
+  "inactive": 21,
+  "skinned": 0,
+  "nomesh": 15
+ },
+ "MAXTEX": 128
+}

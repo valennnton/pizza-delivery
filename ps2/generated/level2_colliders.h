@@ -1,0 +1,18 @@
+/* AUTOGENERADO por tools/convert_colliders.py (level2). No editar. */
+#ifndef LEVEL2_COLLIDERS_H
+#define LEVEL2_COLLIDERS_H
+#include "pz_collide.h"
+/* scripts del juego que se disparan con cada caja */
+#define PZ_SCRIPT_ENEMYFOLLOW 12
+#define PZ_SCRIPT_PIZZAPILE 11
+#define PZ_SCRIPT_SEEENEMY 3
+static const pz_obb level2_boxes[] = {
+  {{121.8404f,2.2852f,12.4200f},{-0.14597f,0.00000f,-0.98929f,0.00000f,1.00000f,0.00000f,0.98929f,0.00000f,-0.14597f},{4.5150f,21.1091f,25.3309f},1,PZ_SCRIPT_SEEENEMY}, /* enemyViewPort */
+  {{162.8360f,2.6126f,179.4043f},{1.00000f,0.00000f,0.00000f,0.00000f,1.00000f,0.00000f,0.00000f,0.00000f,1.00000f},{5.2847f,5.2847f,5.2847f},1,PZ_SCRIPT_PIZZAPILE}, /* sceneTrigger */
+  {{51.4722f,-26.3792f,73.4917f},{-0.03291f,0.00000f,-0.99946f,-0.00000f,1.00000f,0.00000f,0.99946f,0.00000f,-0.03291f},{39.2048f,39.2048f,84.3913f},0,0}, /* Cube */
+  {{51.4722f,-26.3792f,73.4917f},{1.00000f,0.00000f,0.00000f,0.00000f,1.00000f,0.00000f,0.00000f,0.00000f,1.00000f},{39.2048f,39.2048f,164.8447f},0,0}, /* Cube */
+  {{176.8089f,5.3207f,174.0009f},{-0.75355f,0.01939f,0.65710f,-0.00000f,0.99956f,-0.02950f,-0.65739f,-0.02223f,-0.75323f},{2.7800f,5.1400f,2.6450f},1,PZ_SCRIPT_ENEMYFOLLOW}, /* Lurker */
+  {{59.0756f,-26.3792f,152.7436f},{-0.03291f,0.00000f,-0.99946f,-0.00000f,1.00000f,0.00000f,0.99946f,0.00000f,-0.03291f},{42.1436f,39.2048f,84.3913f},0,0}, /* Cube */
+};
+#define LEVEL2_NBOXES 6
+#endif
