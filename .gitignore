@@ -1,0 +1,10 @@
+build/
+dist/
+# Assets originales del juego: NO subirlos a un repo publico
+original/
+*.rar
+*.unitypackage
+level[0-9]
+mainData
+sharedassets*.assets
+unity_default_resources
